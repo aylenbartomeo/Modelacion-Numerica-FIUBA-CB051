@@ -1,6 +1,6 @@
 # Modelación Numérica
 
-Material de la materia **Modelación Numérica** (FIUBA, código CB051), cursada en la cátedra Schwarz.
+Material de la materia **Modelación Numérica** (FIUBA, código CB051), cursada en el 2º cuatrimestre de 2025 en la cátedra Schwarz.
 
 En este repositorio vas a encontrar:
 
