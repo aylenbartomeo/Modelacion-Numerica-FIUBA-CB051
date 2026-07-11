@@ -1,0 +1,10 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
